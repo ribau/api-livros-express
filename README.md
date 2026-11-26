@@ -1,8 +1,22 @@
 # API de livros com Express e SQLite
 
+## AV2 - Revisão 1/2
+
+Atividade individual de revisão da disciplina **BackendFrameworks**, da **UNINASSAU**.
+
+| Identificação | Informação |
+| --- | --- |
+| Instituição | UNINASSAU |
+| Disciplina | BackendFrameworks |
+| Aluno | Vinicius Ribau |
+| Matrícula | 01794959 |
+| Atividade | AV2 - Revisão 1/2 |
+
 ## Objetivo
 
-Projeto individual de uma atividade universitária: cadastrar, listar, atualizar e excluir livros por uma API REST. Os dados são persistidos em SQLite; a aplicação cria o banco, a tabela e a carga inicial automaticamente.
+Desenvolver uma API REST para o gerenciamento de livros, aplicando os conceitos de frameworks de backend estudados na disciplina BackendFrameworks. A aplicação utiliza Node.js, Express e SQLite para cadastrar, listar, atualizar e excluir livros, com validação das requisições e respostas HTTP adequadas.
+
+O banco de dados, a tabela e os três livros iniciais são criados automaticamente pela aplicação. Os registros permanecem armazenados entre execuções, preservando as alterações realizadas.
 
 ## Tecnologias
 
@@ -60,6 +74,10 @@ api-livros-express/
 │   │   └── livros.js
 │   └── app.js
 ├── docs/
+│   ├── capas/
+│   │   ├── capitao-cueca.png
+│   │   ├── diario-de-um-banana.png
+│   │   └── menino-maluquinho.jpg
 │   ├── evidencias/
 │   │   ├── 01.png a 10.png (dez prints obrigatórios)
 │   │   ├── 11.png, 53.png, 54.png, 57.png e 64.png
@@ -98,9 +116,19 @@ A carga inicial contém:
 | 2 | Diário de um Banana | Jeff Kinney | 2007 | Infantil |
 | 3 | O Menino Maluquinho | Ziraldo | 1980 | Infantil |
 
-Os anos indicam a primeira publicação de cada obra. Foram escolhidos os primeiros volumes de Capitão Cueca e Diário de um Banana. Referências: [Companhia das Letras — Capitão Cueca](https://www.companhiadasletras.com.br/BlogPost/3120/adaptacoes-para-o-cinema-previstas-para-2017), [site oficial — Diário de um Banana](https://wimpykid.com/books/diary-of-a-wimpy-kid/) e [Arquivo Nacional — O Menino Maluquinho](https://www.gov.br/memoriasreveladas/pt-br/assuntos/noticias/ziraldo-o-genio-por-tras-do-classico-201co-menino-maluquinho201d-completa-91-anos).
+Os anos indicam a primeira publicação de cada obra. Foram escolhidos os primeiros volumes de Capitão Cueca e Diário de um Banana.
 
 A criação da tabela e a carga inicial ocorrem numa transação. O PRAGMA user_version registra a conclusão da inicialização dentro do próprio arquivo SQLite, sem criar tabelas adicionais. Reinícios preservam inserções, alterações e exclusões, inclusive quando todos os livros forem excluídos. A carga inicial não é repetida. Numa inicialização ainda não registrada, uma consulta de existência também evita inserir novamente um livro inicial já presente.
+
+### Capas e referências dos livros
+
+| As Aventuras do Capitão Cueca | Diário de um Banana | O Menino Maluquinho |
+| :---: | :---: | :---: |
+| <a href="https://pilkey.com/book/the-adventures-of-captain-underpants-book-1"><img src="docs/capas/capitao-cueca.png" alt="Capa de As Aventuras do Capitão Cueca, de Dav Pilkey, edição em inglês" height="220"></a> | <a href="https://wimpykid.com/books/diary-of-a-wimpy-kid/"><img src="docs/capas/diario-de-um-banana.png" alt="Capa de Diário de um Banana, de Jeff Kinney, edição em inglês" height="220"></a> | <a href="https://books.google.com.br/books?hl=pt-BR&amp;id=yccjghHACNcC&amp;lr="><img src="docs/capas/menino-maluquinho.jpg" alt="Capa de O Menino Maluquinho, de Ziraldo" height="220"></a> |
+| Dav Pilkey | Jeff Kinney | Ziraldo |
+| [Página oficial do autor](https://pilkey.com/book/the-adventures-of-captain-underpants-book-1) | [Página oficial do livro](https://wimpykid.com/books/diary-of-a-wimpy-kid/) | [Ficha do livro e capa no Google Livros](https://books.google.com.br/books?hl=pt-BR&id=yccjghHACNcC&lr=) |
+
+As imagens estão armazenadas em docs/capas/. As capas de Capitão Cueca e Diário de um Banana correspondem às edições em inglês exibidas nos sites oficiais. Créditos: Dav Pilkey/Scholastic; Jeff Kinney/ABRAMS; Ziraldo/Editora Melhoramentos (capa disponibilizada no Google Livros).
 
 ## Validação
 
