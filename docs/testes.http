@@ -1,0 +1,62 @@
+# Execute em sequência, com banco recém-criado e API iniciada com npm start.
+
+### 1. Listagem dos três livros iniciais e quantidade — esperado HTTP 200
+GET http://localhost:3000/livros
+
+### 2. Cadastro de um livro — esperado HTTP 201
+POST http://localhost:3000/livros
+Content-Type: application/json
+
+{
+  "titulo": "O Pequeno Príncipe",
+  "autor": "Antoine de Saint-Exupéry",
+  "ano": 1943,
+  "genero": "Fábula"
+}
+
+### 3. Livro cadastrado aparece na listagem — esperado HTTP 200
+GET http://localhost:3000/livros
+
+### 4. Atualização do livro 2 — esperado HTTP 200
+PUT http://localhost:3000/livros/2
+Content-Type: application/json
+
+{
+  "titulo": "Diário de um Banana",
+  "autor": "Jeff Kinney",
+  "ano": 2007,
+  "genero": "Humor"
+}
+
+### 5. Dados atualizados aparecem na listagem — esperado HTTP 200
+GET http://localhost:3000/livros
+
+### 6. Exclusão do livro 3 com confirmação — esperado HTTP 200
+DELETE http://localhost:3000/livros/3
+
+### 7. Livro excluído não aparece na listagem — esperado HTTP 200
+GET http://localhost:3000/livros
+
+### 8. Atualização de livro inexistente — esperado HTTP 404
+PUT http://localhost:3000/livros/9999
+Content-Type: application/json
+
+{
+  "titulo": "Diário de um Banana",
+  "autor": "Jeff Kinney",
+  "ano": 2007,
+  "genero": "Humor"
+}
+
+### 9. Exclusão de livro inexistente — esperado HTTP 404
+DELETE http://localhost:3000/livros/9999
+
+### 10. Cadastro sem campo obrigatório — esperado HTTP 400
+POST http://localhost:3000/livros
+Content-Type: application/json
+
+{
+  "titulo": "Livro incompleto",
+  "autor": "Autor de teste",
+  "ano": 2020
+}

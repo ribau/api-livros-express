@@ -1,0 +1,20 @@
+{
+  "name": "api-livros-express",
+  "version": "1.0.0",
+  "description": "API de livros com Node.js, Express e SQLite para atividade universitária.",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "better-sqlite3": "^13.2.0",
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

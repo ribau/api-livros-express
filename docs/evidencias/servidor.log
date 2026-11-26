@@ -1,0 +1,16 @@
+API de livros disponível em http://localhost:3000
+API de livros disponível em http://localhost:3000
+Erro ao processar a requisição: SqliteError: no such table: livros
+    at C:\Users\v.ribau.fernandes\Documents\Nassau\api-livro\express\src\routes\livros.js:49:94
+    at Layer.handleRequest (C:\Users\v.ribau.fernandes\Documents\Nassau\api-livro\express\node_modules\router\lib\layer.js:169:33)
+    at next (C:\Users\v.ribau.fernandes\Documents\Nassau\api-livro\express\node_modules\router\lib\route.js:163:13)
+    at Route.dispatch (C:\Users\v.ribau.fernandes\Documents\Nassau\api-livro\express\node_modules\router\lib\route.js:123:3)
+    at handle (C:\Users\v.ribau.fernandes\Documents\Nassau\api-livro\express\node_modules\router\index.js:449:11)
+    at Layer.handleRequest (C:\Users\v.ribau.fernandes\Documents\Nassau\api-livro\express\node_modules\router\lib\layer.js:169:33)
+    at C:\Users\v.ribau.fernandes\Documents\Nassau\api-livro\express\node_modules\router\index.js:309:15
+    at processParams (C:\Users\v.ribau.fernandes\Documents\Nassau\api-livro\express\node_modules\router\index.js:619:12)
+    at next (C:\Users\v.ribau.fernandes\Documents\Nassau\api-livro\express\node_modules\router\index.js:305:5)
+    at Function.handle (C:\Users\v.ribau.fernandes\Documents\Nassau\api-livro\express\node_modules\router\index.js:187:3) {
+  code: 'SQLITE_ERROR'
+}
+API de livros disponível em http://localhost:3000
