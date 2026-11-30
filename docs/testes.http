@@ -8,10 +8,10 @@ POST http://localhost:3000/livros
 Content-Type: application/json
 
 {
-  "titulo": "O Pequeno Príncipe",
-  "autor": "Antoine de Saint-Exupéry",
-  "ano": 1943,
-  "genero": "Fábula"
+  "titulo": "A Sociedade do Anel",
+  "autor": "J. R. R. Tolkien",
+  "ano": 1954,
+  "genero": "Fantasia"
 }
 
 ### 3. Livro cadastrado aparece na listagem — esperado HTTP 200
@@ -22,10 +22,10 @@ PUT http://localhost:3000/livros/2
 Content-Type: application/json
 
 {
-  "titulo": "Diário de um Banana",
-  "autor": "Jeff Kinney",
-  "ano": 2007,
-  "genero": "Humor"
+  "titulo": "O Hobbit — Edição revisada",
+  "autor": "J. R. R. Tolkien",
+  "ano": 1937,
+  "genero": "Fantasia"
 }
 
 ### 5. Dados atualizados aparecem na listagem — esperado HTTP 200
@@ -42,10 +42,10 @@ PUT http://localhost:3000/livros/9999
 Content-Type: application/json
 
 {
-  "titulo": "Diário de um Banana",
-  "autor": "Jeff Kinney",
-  "ano": 2007,
-  "genero": "Humor"
+  "titulo": "O Hobbit — Edição revisada",
+  "autor": "J. R. R. Tolkien",
+  "ano": 1937,
+  "genero": "Fantasia"
 }
 
 ### 9. Exclusão de livro inexistente — esperado HTTP 404

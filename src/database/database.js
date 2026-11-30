@@ -27,22 +27,22 @@ db.transaction(() => {
     `);
 
     inserirInicial.run({
-      titulo: 'As Aventuras do Capitão Cueca',
-      autor: 'Dav Pilkey',
+      titulo: 'Harry Potter e a Pedra Filosofal',
+      autor: 'J. K. Rowling',
       ano: 1997,
-      genero: 'Infantil',
+      genero: 'Fantasia',
     });
     inserirInicial.run({
-      titulo: 'Diário de um Banana',
-      autor: 'Jeff Kinney',
-      ano: 2007,
-      genero: 'Infantil',
+      titulo: 'O Hobbit',
+      autor: 'J. R. R. Tolkien',
+      ano: 1937,
+      genero: 'Fantasia',
     });
     inserirInicial.run({
-      titulo: 'O Menino Maluquinho',
-      autor: 'Ziraldo',
-      ano: 1980,
-      genero: 'Infantil',
+      titulo: 'Dom Casmurro',
+      autor: 'Machado de Assis',
+      ano: 1899,
+      genero: 'Romance',
     });
 
     db.pragma('user_version = 1');

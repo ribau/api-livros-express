@@ -74,10 +74,6 @@ api-livros-express/
 │   │   └── livros.js
 │   └── app.js
 ├── docs/
-│   ├── capas/
-│   │   ├── capitao-cueca.png
-│   │   ├── diario-de-um-banana.png
-│   │   └── menino-maluquinho.jpg
 │   ├── evidencias/
 │   │   ├── 01.png a 10.png (dez prints obrigatórios)
 │   │   ├── 11.png, 53.png, 54.png, 57.png e 64.png
@@ -112,23 +108,13 @@ A carga inicial contém:
 
 | id inicial | titulo | autor | ano | genero |
 | --- | --- | --- | --- | --- |
-| 1 | As Aventuras do Capitão Cueca | Dav Pilkey | 1997 | Infantil |
-| 2 | Diário de um Banana | Jeff Kinney | 2007 | Infantil |
-| 3 | O Menino Maluquinho | Ziraldo | 1980 | Infantil |
+| 1 | Harry Potter e a Pedra Filosofal | J. K. Rowling | 1997 | Fantasia |
+| 2 | O Hobbit | J. R. R. Tolkien | 1937 | Fantasia |
+| 3 | Dom Casmurro | Machado de Assis | 1899 | Romance |
 
-Os anos indicam a primeira publicação de cada obra. Foram escolhidos os primeiros volumes de Capitão Cueca e Diário de um Banana.
+Esses são os três livros exigidos na carga inicial da atividade. Os anos são os indicados no enunciado.
 
 A criação da tabela e a carga inicial ocorrem numa transação. O PRAGMA user_version registra a conclusão da inicialização dentro do próprio arquivo SQLite, sem criar tabelas adicionais. Reinícios preservam inserções, alterações e exclusões, inclusive quando todos os livros forem excluídos. A carga inicial não é repetida. Numa inicialização ainda não registrada, uma consulta de existência também evita inserir novamente um livro inicial já presente.
-
-### Capas e referências dos livros
-
-| As Aventuras do Capitão Cueca | Diário de um Banana | O Menino Maluquinho |
-| :---: | :---: | :---: |
-| <a href="https://pilkey.com/book/the-adventures-of-captain-underpants-book-1"><img src="docs/capas/capitao-cueca.png" alt="Capa de As Aventuras do Capitão Cueca, de Dav Pilkey, edição em inglês" height="220"></a> | <a href="https://wimpykid.com/books/diary-of-a-wimpy-kid/"><img src="docs/capas/diario-de-um-banana.png" alt="Capa de Diário de um Banana, de Jeff Kinney, edição em inglês" height="220"></a> | <a href="https://books.google.com.br/books?hl=pt-BR&amp;id=yccjghHACNcC&amp;lr="><img src="docs/capas/menino-maluquinho.jpg" alt="Capa de O Menino Maluquinho, de Ziraldo" height="220"></a> |
-| Dav Pilkey | Jeff Kinney | Ziraldo |
-| [Página oficial do autor](https://pilkey.com/book/the-adventures-of-captain-underpants-book-1) | [Página oficial do livro](https://wimpykid.com/books/diary-of-a-wimpy-kid/) | [Ficha do livro e capa no Google Livros](https://books.google.com.br/books?hl=pt-BR&id=yccjghHACNcC&lr=) |
-
-As imagens estão armazenadas em docs/capas/. As capas de Capitão Cueca e Diário de um Banana correspondem às edições em inglês exibidas nos sites oficiais. Créditos: Dav Pilkey/Scholastic; Jeff Kinney/ABRAMS; Ziraldo/Editora Melhoramentos (capa disponibilizada no Google Livros).
 
 ## Validação
 
@@ -168,24 +154,24 @@ HTTP 200 na primeira inicialização:
   "livros": [
     {
       "id": 1,
-      "titulo": "As Aventuras do Capitão Cueca",
-      "autor": "Dav Pilkey",
+      "titulo": "Harry Potter e a Pedra Filosofal",
+      "autor": "J. K. Rowling",
       "ano": 1997,
-      "genero": "Infantil"
+      "genero": "Fantasia"
     },
     {
       "id": 2,
-      "titulo": "Diário de um Banana",
-      "autor": "Jeff Kinney",
-      "ano": 2007,
-      "genero": "Infantil"
+      "titulo": "O Hobbit",
+      "autor": "J. R. R. Tolkien",
+      "ano": 1937,
+      "genero": "Fantasia"
     },
     {
       "id": 3,
-      "titulo": "O Menino Maluquinho",
-      "autor": "Ziraldo",
-      "ano": 1980,
-      "genero": "Infantil"
+      "titulo": "Dom Casmurro",
+      "autor": "Machado de Assis",
+      "ano": 1899,
+      "genero": "Romance"
     }
   ]
 }
@@ -198,10 +184,10 @@ POST http://localhost:3000/livros
 Content-Type: application/json
 
 {
-  "titulo": "O Pequeno Príncipe",
-  "autor": "Antoine de Saint-Exupéry",
-  "ano": 1943,
-  "genero": "Fábula"
+  "titulo": "A Sociedade do Anel",
+  "autor": "J. R. R. Tolkien",
+  "ano": 1954,
+  "genero": "Fantasia"
 }
 ```
 
@@ -210,10 +196,10 @@ HTTP 201:
 ```json
 {
   "id": 4,
-  "titulo": "O Pequeno Príncipe",
-  "autor": "Antoine de Saint-Exupéry",
-  "ano": 1943,
-  "genero": "Fábula"
+  "titulo": "A Sociedade do Anel",
+  "autor": "J. R. R. Tolkien",
+  "ano": 1954,
+  "genero": "Fantasia"
 }
 ```
 
@@ -224,10 +210,10 @@ PUT http://localhost:3000/livros/2
 Content-Type: application/json
 
 {
-  "titulo": "Diário de um Banana",
-  "autor": "Jeff Kinney",
-  "ano": 2007,
-  "genero": "Humor"
+  "titulo": "O Hobbit — Edição revisada",
+  "autor": "J. R. R. Tolkien",
+  "ano": 1937,
+  "genero": "Fantasia"
 }
 ```
 
@@ -236,10 +222,10 @@ HTTP 200:
 ```json
 {
   "id": 2,
-  "titulo": "Diário de um Banana",
-  "autor": "Jeff Kinney",
-  "ano": 2007,
-  "genero": "Humor"
+  "titulo": "O Hobbit — Edição revisada",
+  "autor": "J. R. R. Tolkien",
+  "ano": 1937,
+  "genero": "Fantasia"
 }
 ```
 
@@ -290,7 +276,7 @@ HTTP 400:
 
 ## Testes executados e prints
 
-Execução real iniciada em **26/11/2026, 14:28:06 (America/Fortaleza)**, com banco novo e servidor na porta 3000. Resultado: **64/64 verificações aprovadas**, incluindo os dez testes obrigatórios.
+Execução real iniciada em **30/11/2026, 14:29:01 (America/Fortaleza)**, com banco novo e servidor na porta 3000. Resultado: **64/64 verificações aprovadas**, incluindo os dez testes obrigatórios.
 
 Os PNGs são capturas do [relatório HTML](docs/evidencias/relatorio.html), gerado a partir das requisições HTTP reais realizadas pelo script com fetch do Node.js. Cada print mostra método, URL, corpo enviado, status e resposta recebida. O [arquivo de resultados](docs/evidencias/resultados.json) preserva os registros completos, incluindo cabeçalhos e horários.
 

@@ -13,12 +13,12 @@ let servidor;
 let bancoCriadoPeloTeste = false;
 let logServidor = '';
 
-const livroNovo = { titulo: 'O Pequeno Príncipe', autor: 'Antoine de Saint-Exupéry', ano: 1943, genero: 'Fábula' };
-const livroAtualizado = { titulo: 'Diário de um Banana', autor: 'Jeff Kinney', ano: 2007, genero: 'Humor' };
+const livroNovo = { titulo: 'A Sociedade do Anel', autor: 'J. R. R. Tolkien', ano: 1954, genero: 'Fantasia' };
+const livroAtualizado = { titulo: 'O Hobbit — Edição revisada', autor: 'J. R. R. Tolkien', ano: 1937, genero: 'Fantasia' };
 const iniciais = [
-  { id: 1, titulo: 'As Aventuras do Capitão Cueca', autor: 'Dav Pilkey', ano: 1997, genero: 'Infantil' },
-  { id: 2, titulo: 'Diário de um Banana', autor: 'Jeff Kinney', ano: 2007, genero: 'Infantil' },
-  { id: 3, titulo: 'O Menino Maluquinho', autor: 'Ziraldo', ano: 1980, genero: 'Infantil' },
+  { id: 1, titulo: 'Harry Potter e a Pedra Filosofal', autor: 'J. K. Rowling', ano: 1997, genero: 'Fantasia' },
+  { id: 2, titulo: 'O Hobbit', autor: 'J. R. R. Tolkien', ano: 1937, genero: 'Fantasia' },
+  { id: 3, titulo: 'Dom Casmurro', autor: 'Machado de Assis', ano: 1899, genero: 'Romance' },
 ];
 
 function iniciarServidor() {
@@ -158,7 +158,7 @@ async function executar() {
       await requisitar(`${metodo}: campo ${campo} com espaços`, metodo, rota, { ...livroNovo, [campo]: '   ' }, 400, mensagem);
       await requisitar(`${metodo}: campo ${campo} nulo`, metodo, rota, { ...livroNovo, [campo]: null }, 400, mensagem);
     }
-    for (const ano of ['1943', 1943.5, null, 9007199254740992]) {
+    for (const ano of ['1954', 1954.5, null, 9007199254740992]) {
       await requisitar(`${metodo}: ano inválido (${JSON.stringify(ano)})`, metodo, rota, { ...livroNovo, ano }, 400, mensagem);
     }
     await requisitar(`${metodo}: id enviado no corpo`, metodo, rota, { ...livroNovo, id: 50 }, 400, mensagem);
