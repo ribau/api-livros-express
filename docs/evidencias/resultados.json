@@ -12,7 +12,7 @@
       "numero": 1,
       "nome": "Listagem dos três livros iniciais e quantidade",
       "categoria": "Obrigatório",
-      "instante": "2026-11-30T17:29:01.115Z",
+      "instante": "2026-11-30T19:21:32.489Z",
       "metodo": "GET",
       "url": "http://localhost:3000/livros",
       "cabecalhosEnviados": {},
@@ -22,7 +22,7 @@
         "connection": "keep-alive",
         "content-length": "312",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:01 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:32 GMT",
         "etag": "W/\"138-zpyj0peY7A+sfRNBvo5vtQs5pn0\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -53,14 +53,14 @@
           }
         ]
       },
-      "duracaoMs": 36,
+      "duracaoMs": 17,
       "aprovado": true
     },
     {
       "numero": 2,
       "nome": "Cadastro de um livro",
       "categoria": "Obrigatório",
-      "instante": "2026-11-30T17:29:01.230Z",
+      "instante": "2026-11-30T19:21:32.521Z",
       "metodo": "POST",
       "url": "http://localhost:3000/livros",
       "cabecalhosEnviados": {
@@ -72,7 +72,7 @@
         "connection": "keep-alive",
         "content-length": "97",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:01 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:32 GMT",
         "etag": "W/\"61-IkClofOQifbd7GK/SpPfZN7+akA\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -84,14 +84,14 @@
         "ano": 1954,
         "genero": "Fantasia"
       },
-      "duracaoMs": 109,
+      "duracaoMs": 29,
       "aprovado": true
     },
     {
       "numero": 3,
       "nome": "Livro cadastrado aparece na listagem",
       "categoria": "Obrigatório",
-      "instante": "2026-11-30T17:29:01.235Z",
+      "instante": "2026-11-30T19:21:32.524Z",
       "metodo": "GET",
       "url": "http://localhost:3000/livros",
       "cabecalhosEnviados": {},
@@ -101,7 +101,7 @@
         "connection": "keep-alive",
         "content-length": "410",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:01 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:32 GMT",
         "etag": "W/\"19a-+a3o7Djd9MThqOXSXzj/9hEYvH4\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -139,14 +139,14 @@
           }
         ]
       },
-      "duracaoMs": 5,
+      "duracaoMs": 2,
       "aprovado": true
     },
     {
       "numero": 4,
       "nome": "Atualização do livro 2",
       "categoria": "Obrigatório",
-      "instante": "2026-11-30T17:29:01.251Z",
+      "instante": "2026-11-30T19:21:32.534Z",
       "metodo": "PUT",
       "url": "http://localhost:3000/livros/2",
       "cabecalhosEnviados": {
@@ -158,7 +158,7 @@
         "connection": "keep-alive",
         "content-length": "108",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:01 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:32 GMT",
         "etag": "W/\"6c-ztp604wkDFd+J4qsYLkWIKr8lhM\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -170,14 +170,14 @@
         "ano": 1937,
         "genero": "Fantasia"
       },
-      "duracaoMs": 16,
+      "duracaoMs": 10,
       "aprovado": true
     },
     {
       "numero": 5,
       "nome": "Dados atualizados aparecem na listagem",
       "categoria": "Obrigatório",
-      "instante": "2026-11-30T17:29:01.256Z",
+      "instante": "2026-11-30T19:21:32.538Z",
       "metodo": "GET",
       "url": "http://localhost:3000/livros",
       "cabecalhosEnviados": {},
@@ -187,7 +187,7 @@
         "connection": "keep-alive",
         "content-length": "432",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:01 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:32 GMT",
         "etag": "W/\"1b0-8iTf62Rr5+XQxvt7N+p6+BixOR0\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -225,14 +225,14 @@
           }
         ]
       },
-      "duracaoMs": 5,
+      "duracaoMs": 3,
       "aprovado": true
     },
     {
       "numero": 6,
       "nome": "Exclusão do livro 3 com confirmação",
       "categoria": "Obrigatório",
-      "instante": "2026-11-30T17:29:01.270Z",
+      "instante": "2026-11-30T19:21:32.546Z",
       "metodo": "DELETE",
       "url": "http://localhost:3000/livros/3",
       "cabecalhosEnviados": {},
@@ -242,7 +242,7 @@
         "connection": "keep-alive",
         "content-length": "43",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:01 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:32 GMT",
         "etag": "W/\"2b-4tCB2rD1f7vNMKe06XS+C0QBXJw\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -250,14 +250,14 @@
       "corpoResposta": {
         "mensagem": "Livro excluído com sucesso."
       },
-      "duracaoMs": 14,
+      "duracaoMs": 8,
       "aprovado": true
     },
     {
       "numero": 7,
       "nome": "Livro excluído não aparece na listagem",
       "categoria": "Obrigatório",
-      "instante": "2026-11-30T17:29:01.274Z",
+      "instante": "2026-11-30T19:21:32.549Z",
       "metodo": "GET",
       "url": "http://localhost:3000/livros",
       "cabecalhosEnviados": {},
@@ -267,7 +267,7 @@
         "connection": "keep-alive",
         "content-length": "342",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:01 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:32 GMT",
         "etag": "W/\"156-mMx9Dqx7DlzwYfXavdOirpBdBp4\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -298,14 +298,14 @@
           }
         ]
       },
-      "duracaoMs": 4,
+      "duracaoMs": 2,
       "aprovado": true
     },
     {
       "numero": 8,
       "nome": "Atualização de livro inexistente",
       "categoria": "Obrigatório",
-      "instante": "2026-11-30T17:29:01.280Z",
+      "instante": "2026-11-30T19:21:32.553Z",
       "metodo": "PUT",
       "url": "http://localhost:3000/livros/9999",
       "cabecalhosEnviados": {
@@ -317,7 +317,7 @@
         "connection": "keep-alive",
         "content-length": "37",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:01 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:32 GMT",
         "etag": "W/\"25-Zd2+PIxXYRj4pOy1BUr3WrB8Z+o\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -325,14 +325,14 @@
       "corpoResposta": {
         "mensagem": "Livro não encontrado."
       },
-      "duracaoMs": 6,
+      "duracaoMs": 4,
       "aprovado": true
     },
     {
       "numero": 9,
       "nome": "Exclusão de livro inexistente",
       "categoria": "Obrigatório",
-      "instante": "2026-11-30T17:29:01.286Z",
+      "instante": "2026-11-30T19:21:32.557Z",
       "metodo": "DELETE",
       "url": "http://localhost:3000/livros/9999",
       "cabecalhosEnviados": {},
@@ -342,7 +342,7 @@
         "connection": "keep-alive",
         "content-length": "37",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:01 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:32 GMT",
         "etag": "W/\"25-Zd2+PIxXYRj4pOy1BUr3WrB8Z+o\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -350,14 +350,14 @@
       "corpoResposta": {
         "mensagem": "Livro não encontrado."
       },
-      "duracaoMs": 5,
+      "duracaoMs": 4,
       "aprovado": true
     },
     {
       "numero": 10,
       "nome": "Cadastro sem campo obrigatório",
       "categoria": "Obrigatório",
-      "instante": "2026-11-30T17:29:01.290Z",
+      "instante": "2026-11-30T19:21:32.560Z",
       "metodo": "POST",
       "url": "http://localhost:3000/livros",
       "cabecalhosEnviados": {
@@ -369,7 +369,7 @@
         "connection": "keep-alive",
         "content-length": "46",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:01 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:32 GMT",
         "etag": "W/\"2e-+yCyfvF/cZW4lA4m5Rg9nqDau9c\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -377,14 +377,14 @@
       "corpoResposta": {
         "mensagem": "O campo genero é obrigatório."
       },
-      "duracaoMs": 4,
+      "duracaoMs": 3,
       "aprovado": true
     },
     {
       "numero": 11,
       "nome": "Reinício preserva dados, sem duplicação ou recriação do livro excluído",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:02.890Z",
+      "instante": "2026-11-30T19:21:33.221Z",
       "metodo": "GET",
       "url": "http://localhost:3000/livros",
       "cabecalhosEnviados": {},
@@ -394,7 +394,7 @@
         "connection": "keep-alive",
         "content-length": "342",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:02 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"156-mMx9Dqx7DlzwYfXavdOirpBdBp4\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -425,14 +425,14 @@
           }
         ]
       },
-      "duracaoMs": 19,
+      "duracaoMs": 7,
       "aprovado": true
     },
     {
       "numero": 12,
       "nome": "POST: ausência do campo titulo",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:02.942Z",
+      "instante": "2026-11-30T19:21:33.241Z",
       "metodo": "POST",
       "url": "http://localhost:3000/livros",
       "cabecalhosEnviados": {
@@ -444,7 +444,7 @@
         "connection": "keep-alive",
         "content-length": "46",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:02 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"2e-zq4ME2KSJ0aW4Q1KY5dOLyW8GEY\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -452,14 +452,14 @@
       "corpoResposta": {
         "mensagem": "O campo titulo é obrigatório."
       },
-      "duracaoMs": 51,
+      "duracaoMs": 20,
       "aprovado": true
     },
     {
       "numero": 13,
       "nome": "POST: ausência do campo autor",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:02.947Z",
+      "instante": "2026-11-30T19:21:33.243Z",
       "metodo": "POST",
       "url": "http://localhost:3000/livros",
       "cabecalhosEnviados": {
@@ -471,7 +471,7 @@
         "connection": "keep-alive",
         "content-length": "45",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:02 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"2d-DjKqSaCVPkJARnzwOPo4oKhquYg\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -479,14 +479,14 @@
       "corpoResposta": {
         "mensagem": "O campo autor é obrigatório."
       },
-      "duracaoMs": 5,
+      "duracaoMs": 2,
       "aprovado": true
     },
     {
       "numero": 14,
       "nome": "POST: ausência do campo ano",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:02.951Z",
+      "instante": "2026-11-30T19:21:33.245Z",
       "metodo": "POST",
       "url": "http://localhost:3000/livros",
       "cabecalhosEnviados": {
@@ -498,7 +498,7 @@
         "connection": "keep-alive",
         "content-length": "43",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:02 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"2b-ctccyLtX7WWIxw2+QcsscEFO28k\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -506,14 +506,14 @@
       "corpoResposta": {
         "mensagem": "O campo ano é obrigatório."
       },
-      "duracaoMs": 4,
+      "duracaoMs": 2,
       "aprovado": true
     },
     {
       "numero": 15,
       "nome": "POST: ausência do campo genero",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:02.955Z",
+      "instante": "2026-11-30T19:21:33.249Z",
       "metodo": "POST",
       "url": "http://localhost:3000/livros",
       "cabecalhosEnviados": {
@@ -525,7 +525,7 @@
         "connection": "keep-alive",
         "content-length": "46",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:02 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"2e-+yCyfvF/cZW4lA4m5Rg9nqDau9c\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -540,7 +540,7 @@
       "numero": 16,
       "nome": "POST: campo titulo com espaços",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:02.960Z",
+      "instante": "2026-11-30T19:21:33.253Z",
       "metodo": "POST",
       "url": "http://localhost:3000/livros",
       "cabecalhosEnviados": {
@@ -552,7 +552,7 @@
         "connection": "keep-alive",
         "content-length": "59",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:02 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"3b-ATpF46jdscb7hzotCNkrbgvrlUg\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -567,7 +567,7 @@
       "numero": 17,
       "nome": "POST: campo titulo nulo",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:02.965Z",
+      "instante": "2026-11-30T19:21:33.256Z",
       "metodo": "POST",
       "url": "http://localhost:3000/livros",
       "cabecalhosEnviados": {
@@ -579,7 +579,7 @@
         "connection": "keep-alive",
         "content-length": "59",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:02 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"3b-ATpF46jdscb7hzotCNkrbgvrlUg\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -587,14 +587,14 @@
       "corpoResposta": {
         "mensagem": "O campo titulo deve ser um texto não vazio."
       },
-      "duracaoMs": 5,
+      "duracaoMs": 3,
       "aprovado": true
     },
     {
       "numero": 18,
       "nome": "POST: campo autor com espaços",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:02.968Z",
+      "instante": "2026-11-30T19:21:33.259Z",
       "metodo": "POST",
       "url": "http://localhost:3000/livros",
       "cabecalhosEnviados": {
@@ -606,7 +606,7 @@
         "connection": "keep-alive",
         "content-length": "58",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:02 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"3a-pzMTXAuvR6JqIClbkARYlBl3H4Y\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -621,7 +621,7 @@
       "numero": 19,
       "nome": "POST: campo autor nulo",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:02.972Z",
+      "instante": "2026-11-30T19:21:33.263Z",
       "metodo": "POST",
       "url": "http://localhost:3000/livros",
       "cabecalhosEnviados": {
@@ -633,7 +633,7 @@
         "connection": "keep-alive",
         "content-length": "58",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:02 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"3a-pzMTXAuvR6JqIClbkARYlBl3H4Y\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -648,7 +648,7 @@
       "numero": 20,
       "nome": "POST: campo genero com espaços",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:02.977Z",
+      "instante": "2026-11-30T19:21:33.266Z",
       "metodo": "POST",
       "url": "http://localhost:3000/livros",
       "cabecalhosEnviados": {
@@ -660,7 +660,7 @@
         "connection": "keep-alive",
         "content-length": "59",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:02 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"3b-8DEiPff+Lp7UM4NuVMMo4EGo3Fc\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -668,14 +668,14 @@
       "corpoResposta": {
         "mensagem": "O campo genero deve ser um texto não vazio."
       },
-      "duracaoMs": 4,
+      "duracaoMs": 3,
       "aprovado": true
     },
     {
       "numero": 21,
       "nome": "POST: campo genero nulo",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:02.981Z",
+      "instante": "2026-11-30T19:21:33.269Z",
       "metodo": "POST",
       "url": "http://localhost:3000/livros",
       "cabecalhosEnviados": {
@@ -687,7 +687,7 @@
         "connection": "keep-alive",
         "content-length": "59",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:02 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"3b-8DEiPff+Lp7UM4NuVMMo4EGo3Fc\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -695,14 +695,14 @@
       "corpoResposta": {
         "mensagem": "O campo genero deve ser um texto não vazio."
       },
-      "duracaoMs": 4,
+      "duracaoMs": 3,
       "aprovado": true
     },
     {
       "numero": 22,
       "nome": "POST: ano inválido (\"1954\")",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:02.984Z",
+      "instante": "2026-11-30T19:21:33.272Z",
       "metodo": "POST",
       "url": "http://localhost:3000/livros",
       "cabecalhosEnviados": {
@@ -714,7 +714,7 @@
         "connection": "keep-alive",
         "content-length": "70",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:02 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"46-oF/ys6l1DT57nqHM+QgTxxPGYhs\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -729,7 +729,7 @@
       "numero": 23,
       "nome": "POST: ano inválido (1954.5)",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:02.988Z",
+      "instante": "2026-11-30T19:21:33.276Z",
       "metodo": "POST",
       "url": "http://localhost:3000/livros",
       "cabecalhosEnviados": {
@@ -741,7 +741,7 @@
         "connection": "keep-alive",
         "content-length": "70",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:02 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"46-oF/ys6l1DT57nqHM+QgTxxPGYhs\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -749,14 +749,14 @@
       "corpoResposta": {
         "mensagem": "O campo ano deve ser um número inteiro seguro em JSON."
       },
-      "duracaoMs": 4,
+      "duracaoMs": 3,
       "aprovado": true
     },
     {
       "numero": 24,
       "nome": "POST: ano inválido (null)",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:02.991Z",
+      "instante": "2026-11-30T19:21:33.280Z",
       "metodo": "POST",
       "url": "http://localhost:3000/livros",
       "cabecalhosEnviados": {
@@ -768,7 +768,7 @@
         "connection": "keep-alive",
         "content-length": "70",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:02 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"46-oF/ys6l1DT57nqHM+QgTxxPGYhs\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -776,14 +776,14 @@
       "corpoResposta": {
         "mensagem": "O campo ano deve ser um número inteiro seguro em JSON."
       },
-      "duracaoMs": 3,
+      "duracaoMs": 4,
       "aprovado": true
     },
     {
       "numero": 25,
       "nome": "POST: ano inválido (9007199254740992)",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:02.994Z",
+      "instante": "2026-11-30T19:21:33.282Z",
       "metodo": "POST",
       "url": "http://localhost:3000/livros",
       "cabecalhosEnviados": {
@@ -795,7 +795,7 @@
         "connection": "keep-alive",
         "content-length": "70",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:02 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"46-oF/ys6l1DT57nqHM+QgTxxPGYhs\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -803,14 +803,14 @@
       "corpoResposta": {
         "mensagem": "O campo ano deve ser um número inteiro seguro em JSON."
       },
-      "duracaoMs": 3,
+      "duracaoMs": 2,
       "aprovado": true
     },
     {
       "numero": 26,
       "nome": "POST: id enviado no corpo",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:02.997Z",
+      "instante": "2026-11-30T19:21:33.285Z",
       "metodo": "POST",
       "url": "http://localhost:3000/livros",
       "cabecalhosEnviados": {
@@ -822,7 +822,7 @@
         "connection": "keep-alive",
         "content-length": "80",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:02 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"50-aG2ZL2/mgijTEw73jyptGV22sEw\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -830,14 +830,14 @@
       "corpoResposta": {
         "mensagem": "Campos não permitidos. Envie apenas titulo, autor, ano e genero."
       },
-      "duracaoMs": 2,
+      "duracaoMs": 3,
       "aprovado": true
     },
     {
       "numero": 27,
       "nome": "POST: campo desconhecido",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:03.001Z",
+      "instante": "2026-11-30T19:21:33.288Z",
       "metodo": "POST",
       "url": "http://localhost:3000/livros",
       "cabecalhosEnviados": {
@@ -849,7 +849,7 @@
         "connection": "keep-alive",
         "content-length": "80",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:02 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"50-aG2ZL2/mgijTEw73jyptGV22sEw\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -864,7 +864,7 @@
       "numero": 28,
       "nome": "POST: lista no lugar de objeto",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:03.011Z",
+      "instante": "2026-11-30T19:21:33.290Z",
       "metodo": "POST",
       "url": "http://localhost:3000/livros",
       "cabecalhosEnviados": {
@@ -876,32 +876,7 @@
         "connection": "keep-alive",
         "content-length": "68",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:02 GMT",
-        "etag": "W/\"44-LcRwmdxD2nJO0O1h17l6raO6n1s\"",
-        "keep-alive": "timeout=5",
-        "x-powered-by": "Express"
-      },
-      "corpoResposta": {
-        "mensagem": "Envie um objeto JSON com titulo, autor, ano e genero."
-      },
-      "duracaoMs": 10,
-      "aprovado": true
-    },
-    {
-      "numero": 29,
-      "nome": "POST: corpo ausente",
-      "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:03.013Z",
-      "metodo": "POST",
-      "url": "http://localhost:3000/livros",
-      "cabecalhosEnviados": {},
-      "corpoEnviado": null,
-      "status": 400,
-      "cabecalhosResposta": {
-        "connection": "keep-alive",
-        "content-length": "68",
-        "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:03 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"44-LcRwmdxD2nJO0O1h17l6raO6n1s\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -913,10 +888,35 @@
       "aprovado": true
     },
     {
+      "numero": 29,
+      "nome": "POST: corpo ausente",
+      "categoria": "Complementar",
+      "instante": "2026-11-30T19:21:33.292Z",
+      "metodo": "POST",
+      "url": "http://localhost:3000/livros",
+      "cabecalhosEnviados": {},
+      "corpoEnviado": null,
+      "status": 400,
+      "cabecalhosResposta": {
+        "connection": "keep-alive",
+        "content-length": "68",
+        "content-type": "application/json; charset=utf-8",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
+        "etag": "W/\"44-LcRwmdxD2nJO0O1h17l6raO6n1s\"",
+        "keep-alive": "timeout=5",
+        "x-powered-by": "Express"
+      },
+      "corpoResposta": {
+        "mensagem": "Envie um objeto JSON com titulo, autor, ano e genero."
+      },
+      "duracaoMs": 1,
+      "aprovado": true
+    },
+    {
       "numero": 30,
       "nome": "PUT: ausência do campo titulo",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:03.017Z",
+      "instante": "2026-11-30T19:21:33.293Z",
       "metodo": "PUT",
       "url": "http://localhost:3000/livros/2",
       "cabecalhosEnviados": {
@@ -928,7 +928,7 @@
         "connection": "keep-alive",
         "content-length": "46",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:03 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"2e-zq4ME2KSJ0aW4Q1KY5dOLyW8GEY\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -936,14 +936,14 @@
       "corpoResposta": {
         "mensagem": "O campo titulo é obrigatório."
       },
-      "duracaoMs": 4,
+      "duracaoMs": 1,
       "aprovado": true
     },
     {
       "numero": 31,
       "nome": "PUT: ausência do campo autor",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:03.021Z",
+      "instante": "2026-11-30T19:21:33.295Z",
       "metodo": "PUT",
       "url": "http://localhost:3000/livros/2",
       "cabecalhosEnviados": {
@@ -955,7 +955,7 @@
         "connection": "keep-alive",
         "content-length": "45",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:03 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"2d-DjKqSaCVPkJARnzwOPo4oKhquYg\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -963,14 +963,14 @@
       "corpoResposta": {
         "mensagem": "O campo autor é obrigatório."
       },
-      "duracaoMs": 3,
+      "duracaoMs": 1,
       "aprovado": true
     },
     {
       "numero": 32,
       "nome": "PUT: ausência do campo ano",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:03.024Z",
+      "instante": "2026-11-30T19:21:33.297Z",
       "metodo": "PUT",
       "url": "http://localhost:3000/livros/2",
       "cabecalhosEnviados": {
@@ -982,7 +982,7 @@
         "connection": "keep-alive",
         "content-length": "43",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:03 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"2b-ctccyLtX7WWIxw2+QcsscEFO28k\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -997,7 +997,7 @@
       "numero": 33,
       "nome": "PUT: ausência do campo genero",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:03.027Z",
+      "instante": "2026-11-30T19:21:33.299Z",
       "metodo": "PUT",
       "url": "http://localhost:3000/livros/2",
       "cabecalhosEnviados": {
@@ -1009,7 +1009,7 @@
         "connection": "keep-alive",
         "content-length": "46",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:03 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"2e-+yCyfvF/cZW4lA4m5Rg9nqDau9c\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -1017,14 +1017,14 @@
       "corpoResposta": {
         "mensagem": "O campo genero é obrigatório."
       },
-      "duracaoMs": 3,
+      "duracaoMs": 1,
       "aprovado": true
     },
     {
       "numero": 34,
       "nome": "PUT: campo titulo com espaços",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:03.030Z",
+      "instante": "2026-11-30T19:21:33.300Z",
       "metodo": "PUT",
       "url": "http://localhost:3000/livros/2",
       "cabecalhosEnviados": {
@@ -1036,7 +1036,7 @@
         "connection": "keep-alive",
         "content-length": "59",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:03 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"3b-ATpF46jdscb7hzotCNkrbgvrlUg\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -1044,14 +1044,14 @@
       "corpoResposta": {
         "mensagem": "O campo titulo deve ser um texto não vazio."
       },
-      "duracaoMs": 3,
+      "duracaoMs": 1,
       "aprovado": true
     },
     {
       "numero": 35,
       "nome": "PUT: campo titulo nulo",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:03.033Z",
+      "instante": "2026-11-30T19:21:33.301Z",
       "metodo": "PUT",
       "url": "http://localhost:3000/livros/2",
       "cabecalhosEnviados": {
@@ -1063,7 +1063,7 @@
         "connection": "keep-alive",
         "content-length": "59",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:03 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"3b-ATpF46jdscb7hzotCNkrbgvrlUg\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -1071,14 +1071,14 @@
       "corpoResposta": {
         "mensagem": "O campo titulo deve ser um texto não vazio."
       },
-      "duracaoMs": 3,
+      "duracaoMs": 1,
       "aprovado": true
     },
     {
       "numero": 36,
       "nome": "PUT: campo autor com espaços",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:03.036Z",
+      "instante": "2026-11-30T19:21:33.303Z",
       "metodo": "PUT",
       "url": "http://localhost:3000/livros/2",
       "cabecalhosEnviados": {
@@ -1090,7 +1090,7 @@
         "connection": "keep-alive",
         "content-length": "58",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:03 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"3a-pzMTXAuvR6JqIClbkARYlBl3H4Y\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -1098,14 +1098,14 @@
       "corpoResposta": {
         "mensagem": "O campo autor deve ser um texto não vazio."
       },
-      "duracaoMs": 3,
+      "duracaoMs": 1,
       "aprovado": true
     },
     {
       "numero": 37,
       "nome": "PUT: campo autor nulo",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:03.039Z",
+      "instante": "2026-11-30T19:21:33.306Z",
       "metodo": "PUT",
       "url": "http://localhost:3000/livros/2",
       "cabecalhosEnviados": {
@@ -1117,7 +1117,7 @@
         "connection": "keep-alive",
         "content-length": "58",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:03 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"3a-pzMTXAuvR6JqIClbkARYlBl3H4Y\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -1125,14 +1125,14 @@
       "corpoResposta": {
         "mensagem": "O campo autor deve ser um texto não vazio."
       },
-      "duracaoMs": 3,
+      "duracaoMs": 4,
       "aprovado": true
     },
     {
       "numero": 38,
       "nome": "PUT: campo genero com espaços",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:03.041Z",
+      "instante": "2026-11-30T19:21:33.309Z",
       "metodo": "PUT",
       "url": "http://localhost:3000/livros/2",
       "cabecalhosEnviados": {
@@ -1144,7 +1144,7 @@
         "connection": "keep-alive",
         "content-length": "59",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:03 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"3b-8DEiPff+Lp7UM4NuVMMo4EGo3Fc\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -1152,14 +1152,14 @@
       "corpoResposta": {
         "mensagem": "O campo genero deve ser um texto não vazio."
       },
-      "duracaoMs": 3,
+      "duracaoMs": 2,
       "aprovado": true
     },
     {
       "numero": 39,
       "nome": "PUT: campo genero nulo",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:03.044Z",
+      "instante": "2026-11-30T19:21:33.312Z",
       "metodo": "PUT",
       "url": "http://localhost:3000/livros/2",
       "cabecalhosEnviados": {
@@ -1171,7 +1171,7 @@
         "connection": "keep-alive",
         "content-length": "59",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:03 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"3b-8DEiPff+Lp7UM4NuVMMo4EGo3Fc\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -1186,7 +1186,7 @@
       "numero": 40,
       "nome": "PUT: ano inválido (\"1954\")",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:03.047Z",
+      "instante": "2026-11-30T19:21:33.314Z",
       "metodo": "PUT",
       "url": "http://localhost:3000/livros/2",
       "cabecalhosEnviados": {
@@ -1198,7 +1198,7 @@
         "connection": "keep-alive",
         "content-length": "70",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:03 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"46-oF/ys6l1DT57nqHM+QgTxxPGYhs\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -1213,7 +1213,7 @@
       "numero": 41,
       "nome": "PUT: ano inválido (1954.5)",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:03.050Z",
+      "instante": "2026-11-30T19:21:33.315Z",
       "metodo": "PUT",
       "url": "http://localhost:3000/livros/2",
       "cabecalhosEnviados": {
@@ -1225,7 +1225,7 @@
         "connection": "keep-alive",
         "content-length": "70",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:03 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"46-oF/ys6l1DT57nqHM+QgTxxPGYhs\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -1233,14 +1233,14 @@
       "corpoResposta": {
         "mensagem": "O campo ano deve ser um número inteiro seguro em JSON."
       },
-      "duracaoMs": 4,
+      "duracaoMs": 1,
       "aprovado": true
     },
     {
       "numero": 42,
       "nome": "PUT: ano inválido (null)",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:03.054Z",
+      "instante": "2026-11-30T19:21:33.316Z",
       "metodo": "PUT",
       "url": "http://localhost:3000/livros/2",
       "cabecalhosEnviados": {
@@ -1252,7 +1252,7 @@
         "connection": "keep-alive",
         "content-length": "70",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:03 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"46-oF/ys6l1DT57nqHM+QgTxxPGYhs\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -1260,14 +1260,14 @@
       "corpoResposta": {
         "mensagem": "O campo ano deve ser um número inteiro seguro em JSON."
       },
-      "duracaoMs": 3,
+      "duracaoMs": 1,
       "aprovado": true
     },
     {
       "numero": 43,
       "nome": "PUT: ano inválido (9007199254740992)",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:03.057Z",
+      "instante": "2026-11-30T19:21:33.318Z",
       "metodo": "PUT",
       "url": "http://localhost:3000/livros/2",
       "cabecalhosEnviados": {
@@ -1279,7 +1279,7 @@
         "connection": "keep-alive",
         "content-length": "70",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:03 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"46-oF/ys6l1DT57nqHM+QgTxxPGYhs\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -1287,14 +1287,14 @@
       "corpoResposta": {
         "mensagem": "O campo ano deve ser um número inteiro seguro em JSON."
       },
-      "duracaoMs": 3,
+      "duracaoMs": 2,
       "aprovado": true
     },
     {
       "numero": 44,
       "nome": "PUT: id enviado no corpo",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:03.060Z",
+      "instante": "2026-11-30T19:21:33.319Z",
       "metodo": "PUT",
       "url": "http://localhost:3000/livros/2",
       "cabecalhosEnviados": {
@@ -1306,7 +1306,7 @@
         "connection": "keep-alive",
         "content-length": "80",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:03 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"50-aG2ZL2/mgijTEw73jyptGV22sEw\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -1314,14 +1314,14 @@
       "corpoResposta": {
         "mensagem": "Campos não permitidos. Envie apenas titulo, autor, ano e genero."
       },
-      "duracaoMs": 3,
+      "duracaoMs": 1,
       "aprovado": true
     },
     {
       "numero": 45,
       "nome": "PUT: campo desconhecido",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:03.063Z",
+      "instante": "2026-11-30T19:21:33.320Z",
       "metodo": "PUT",
       "url": "http://localhost:3000/livros/2",
       "cabecalhosEnviados": {
@@ -1333,7 +1333,7 @@
         "connection": "keep-alive",
         "content-length": "80",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:03 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"50-aG2ZL2/mgijTEw73jyptGV22sEw\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -1341,14 +1341,14 @@
       "corpoResposta": {
         "mensagem": "Campos não permitidos. Envie apenas titulo, autor, ano e genero."
       },
-      "duracaoMs": 3,
+      "duracaoMs": 1,
       "aprovado": true
     },
     {
       "numero": 46,
       "nome": "PUT: lista no lugar de objeto",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:03.067Z",
+      "instante": "2026-11-30T19:21:33.322Z",
       "metodo": "PUT",
       "url": "http://localhost:3000/livros/2",
       "cabecalhosEnviados": {
@@ -1360,7 +1360,7 @@
         "connection": "keep-alive",
         "content-length": "68",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:03 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"44-LcRwmdxD2nJO0O1h17l6raO6n1s\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -1368,14 +1368,14 @@
       "corpoResposta": {
         "mensagem": "Envie um objeto JSON com titulo, autor, ano e genero."
       },
-      "duracaoMs": 3,
+      "duracaoMs": 2,
       "aprovado": true
     },
     {
       "numero": 47,
       "nome": "PUT: corpo ausente",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:03.069Z",
+      "instante": "2026-11-30T19:21:33.323Z",
       "metodo": "PUT",
       "url": "http://localhost:3000/livros/2",
       "cabecalhosEnviados": {},
@@ -1385,7 +1385,7 @@
         "connection": "keep-alive",
         "content-length": "68",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:03 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"44-LcRwmdxD2nJO0O1h17l6raO6n1s\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -1393,14 +1393,14 @@
       "corpoResposta": {
         "mensagem": "Envie um objeto JSON com titulo, autor, ano e genero."
       },
-      "duracaoMs": 2,
+      "duracaoMs": 1,
       "aprovado": true
     },
     {
       "numero": 48,
       "nome": "Identificador inválido: abc",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:03.072Z",
+      "instante": "2026-11-30T19:21:33.324Z",
       "metodo": "DELETE",
       "url": "http://localhost:3000/livros/abc",
       "cabecalhosEnviados": {},
@@ -1410,7 +1410,7 @@
         "connection": "keep-alive",
         "content-length": "64",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:03 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"40-XWMxBhiLRHAa99+mVhL1ZbpLWGE\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -1418,14 +1418,14 @@
       "corpoResposta": {
         "mensagem": "O id deve ser um número inteiro positivo seguro."
       },
-      "duracaoMs": 3,
+      "duracaoMs": 1,
       "aprovado": true
     },
     {
       "numero": 49,
       "nome": "Identificador inválido: 0",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:03.074Z",
+      "instante": "2026-11-30T19:21:33.325Z",
       "metodo": "DELETE",
       "url": "http://localhost:3000/livros/0",
       "cabecalhosEnviados": {},
@@ -1435,7 +1435,32 @@
         "connection": "keep-alive",
         "content-length": "64",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:03 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
+        "etag": "W/\"40-XWMxBhiLRHAa99+mVhL1ZbpLWGE\"",
+        "keep-alive": "timeout=5",
+        "x-powered-by": "Express"
+      },
+      "corpoResposta": {
+        "mensagem": "O id deve ser um número inteiro positivo seguro."
+      },
+      "duracaoMs": 1,
+      "aprovado": true
+    },
+    {
+      "numero": 50,
+      "nome": "Identificador inválido: -1",
+      "categoria": "Complementar",
+      "instante": "2026-11-30T19:21:33.327Z",
+      "metodo": "DELETE",
+      "url": "http://localhost:3000/livros/-1",
+      "cabecalhosEnviados": {},
+      "corpoEnviado": null,
+      "status": 400,
+      "cabecalhosResposta": {
+        "connection": "keep-alive",
+        "content-length": "64",
+        "content-type": "application/json; charset=utf-8",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"40-XWMxBhiLRHAa99+mVhL1ZbpLWGE\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -1447,35 +1472,10 @@
       "aprovado": true
     },
     {
-      "numero": 50,
-      "nome": "Identificador inválido: -1",
-      "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:03.077Z",
-      "metodo": "DELETE",
-      "url": "http://localhost:3000/livros/-1",
-      "cabecalhosEnviados": {},
-      "corpoEnviado": null,
-      "status": 400,
-      "cabecalhosResposta": {
-        "connection": "keep-alive",
-        "content-length": "64",
-        "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:03 GMT",
-        "etag": "W/\"40-XWMxBhiLRHAa99+mVhL1ZbpLWGE\"",
-        "keep-alive": "timeout=5",
-        "x-powered-by": "Express"
-      },
-      "corpoResposta": {
-        "mensagem": "O id deve ser um número inteiro positivo seguro."
-      },
-      "duracaoMs": 3,
-      "aprovado": true
-    },
-    {
       "numero": 51,
       "nome": "Identificador inválido: 1.5",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:03.080Z",
+      "instante": "2026-11-30T19:21:33.328Z",
       "metodo": "DELETE",
       "url": "http://localhost:3000/livros/1.5",
       "cabecalhosEnviados": {},
@@ -1485,7 +1485,7 @@
         "connection": "keep-alive",
         "content-length": "64",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:03 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"40-XWMxBhiLRHAa99+mVhL1ZbpLWGE\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -1493,14 +1493,14 @@
       "corpoResposta": {
         "mensagem": "O id deve ser um número inteiro positivo seguro."
       },
-      "duracaoMs": 3,
+      "duracaoMs": 1,
       "aprovado": true
     },
     {
       "numero": 52,
       "nome": "Identificador inválido: 9007199254740992",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:03.083Z",
+      "instante": "2026-11-30T19:21:33.329Z",
       "metodo": "DELETE",
       "url": "http://localhost:3000/livros/9007199254740992",
       "cabecalhosEnviados": {},
@@ -1510,7 +1510,7 @@
         "connection": "keep-alive",
         "content-length": "64",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:03 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"40-XWMxBhiLRHAa99+mVhL1ZbpLWGE\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -1518,14 +1518,14 @@
       "corpoResposta": {
         "mensagem": "O id deve ser um número inteiro positivo seguro."
       },
-      "duracaoMs": 3,
+      "duracaoMs": 1,
       "aprovado": true
     },
     {
       "numero": 53,
       "nome": "JSON malformado",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:03.087Z",
+      "instante": "2026-11-30T19:21:33.331Z",
       "metodo": "POST",
       "url": "http://localhost:3000/livros",
       "cabecalhosEnviados": {
@@ -1537,7 +1537,7 @@
         "connection": "keep-alive",
         "content-length": "65",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:03 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"41-e5lcT9spIH0r39dpZORtFsWe0CI\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -1545,14 +1545,14 @@
       "corpoResposta": {
         "mensagem": "JSON inválido. Verifique o corpo da requisição."
       },
-      "duracaoMs": 5,
+      "duracaoMs": 2,
       "aprovado": true
     },
     {
       "numero": 54,
       "nome": "Rota desconhecida",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:03.090Z",
+      "instante": "2026-11-30T19:21:33.332Z",
       "metodo": "GET",
       "url": "http://localhost:3000/inexistente",
       "cabecalhosEnviados": {},
@@ -1562,7 +1562,7 @@
         "connection": "keep-alive",
         "content-length": "36",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:03 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"24-p8Cq6E2lf62xNK8nCdwSLTaoGGo\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -1570,14 +1570,14 @@
       "corpoResposta": {
         "mensagem": "Rota não encontrada."
       },
-      "duracaoMs": 2,
+      "duracaoMs": 1,
       "aprovado": true
     },
     {
       "numero": 55,
       "nome": "Corpo maior que o limite do Express",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:03.096Z",
+      "instante": "2026-11-30T19:21:33.335Z",
       "metodo": "POST",
       "url": "http://localhost:3000/livros",
       "cabecalhosEnviados": {
@@ -1589,7 +1589,7 @@
         "connection": "keep-alive",
         "content-length": "65",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:03 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"41-IW6SCDXkt54C+R9wK+uvrBU9oGc\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -1597,14 +1597,14 @@
       "corpoResposta": {
         "mensagem": "O corpo da requisição excede o limite permitido."
       },
-      "duracaoMs": 6,
+      "duracaoMs": 2,
       "aprovado": true
     },
     {
       "numero": 56,
       "nome": "Codificação não suportada",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:03.099Z",
+      "instante": "2026-11-30T19:21:33.336Z",
       "metodo": "POST",
       "url": "http://localhost:3000/livros",
       "cabecalhosEnviados": {
@@ -1616,7 +1616,7 @@
         "connection": "keep-alive",
         "content-length": "69",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:03 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"45-q7kVVIP/k0acp2xhtYG9lxs/IFE\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -1624,14 +1624,14 @@
       "corpoResposta": {
         "mensagem": "Codificação do corpo da requisição não suportada."
       },
-      "duracaoMs": 3,
+      "duracaoMs": 1,
       "aprovado": true
     },
     {
       "numero": 57,
       "nome": "Falha de banco retorna mensagem genérica sem detalhes internos",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:03.129Z",
+      "instante": "2026-11-30T19:21:33.349Z",
       "metodo": "GET",
       "url": "http://localhost:3000/livros",
       "cabecalhosEnviados": {},
@@ -1641,7 +1641,7 @@
         "connection": "keep-alive",
         "content-length": "68",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:03 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"44-xWP3RnYi3SLsTZRb2IhhZ5iSBjo\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -1649,14 +1649,14 @@
       "corpoResposta": {
         "mensagem": "Erro interno do servidor. Tente novamente mais tarde."
       },
-      "duracaoMs": 5,
+      "duracaoMs": 2,
       "aprovado": true
     },
     {
       "numero": 58,
       "nome": "Banco continua íntegro após validações e recuperação da falha",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:03.143Z",
+      "instante": "2026-11-30T19:21:33.356Z",
       "metodo": "GET",
       "url": "http://localhost:3000/livros",
       "cabecalhosEnviados": {},
@@ -1666,7 +1666,7 @@
         "connection": "keep-alive",
         "content-length": "342",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:03 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"156-mMx9Dqx7DlzwYfXavdOirpBdBp4\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -1697,14 +1697,14 @@
           }
         ]
       },
-      "duracaoMs": 4,
+      "duracaoMs": 2,
       "aprovado": true
     },
     {
       "numero": 59,
       "nome": "Remoção de espaços nas extremidades dos textos",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:03.156Z",
+      "instante": "2026-11-30T19:21:33.361Z",
       "metodo": "POST",
       "url": "http://localhost:3000/livros",
       "cabecalhosEnviados": {
@@ -1716,7 +1716,7 @@
         "connection": "keep-alive",
         "content-length": "84",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:03 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"54-uqlRYgBkPD5LzxmFoueElA2h4CI\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -1728,14 +1728,14 @@
         "ano": 2020,
         "genero": "Romance"
       },
-      "duracaoMs": 13,
+      "duracaoMs": 5,
       "aprovado": true
     },
     {
       "numero": 60,
       "nome": "Esvaziamento controlado: exclusão do livro 1",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:03.172Z",
+      "instante": "2026-11-30T19:21:33.366Z",
       "metodo": "DELETE",
       "url": "http://localhost:3000/livros/1",
       "cabecalhosEnviados": {},
@@ -1745,7 +1745,7 @@
         "connection": "keep-alive",
         "content-length": "43",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:03 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"2b-4tCB2rD1f7vNMKe06XS+C0QBXJw\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -1753,14 +1753,14 @@
       "corpoResposta": {
         "mensagem": "Livro excluído com sucesso."
       },
-      "duracaoMs": 15,
+      "duracaoMs": 5,
       "aprovado": true
     },
     {
       "numero": 61,
       "nome": "Esvaziamento controlado: exclusão do livro 2",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:03.185Z",
+      "instante": "2026-11-30T19:21:33.371Z",
       "metodo": "DELETE",
       "url": "http://localhost:3000/livros/2",
       "cabecalhosEnviados": {},
@@ -1770,7 +1770,7 @@
         "connection": "keep-alive",
         "content-length": "43",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:03 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"2b-4tCB2rD1f7vNMKe06XS+C0QBXJw\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -1778,14 +1778,14 @@
       "corpoResposta": {
         "mensagem": "Livro excluído com sucesso."
       },
-      "duracaoMs": 13,
+      "duracaoMs": 5,
       "aprovado": true
     },
     {
       "numero": 62,
       "nome": "Esvaziamento controlado: exclusão do livro 4",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:03.200Z",
+      "instante": "2026-11-30T19:21:33.376Z",
       "metodo": "DELETE",
       "url": "http://localhost:3000/livros/4",
       "cabecalhosEnviados": {},
@@ -1795,7 +1795,7 @@
         "connection": "keep-alive",
         "content-length": "43",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:03 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"2b-4tCB2rD1f7vNMKe06XS+C0QBXJw\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -1803,14 +1803,14 @@
       "corpoResposta": {
         "mensagem": "Livro excluído com sucesso."
       },
-      "duracaoMs": 15,
+      "duracaoMs": 5,
       "aprovado": true
     },
     {
       "numero": 63,
       "nome": "Esvaziamento controlado: exclusão do livro 5",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:03.217Z",
+      "instante": "2026-11-30T19:21:33.381Z",
       "metodo": "DELETE",
       "url": "http://localhost:3000/livros/5",
       "cabecalhosEnviados": {},
@@ -1820,7 +1820,7 @@
         "connection": "keep-alive",
         "content-length": "43",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:03 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:33 GMT",
         "etag": "W/\"2b-4tCB2rD1f7vNMKe06XS+C0QBXJw\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -1828,14 +1828,14 @@
       "corpoResposta": {
         "mensagem": "Livro excluído com sucesso."
       },
-      "duracaoMs": 17,
+      "duracaoMs": 5,
       "aprovado": true
     },
     {
       "numero": 64,
       "nome": "Reinício com banco vazio não repõe livros excluídos",
       "categoria": "Complementar",
-      "instante": "2026-11-30T17:29:04.850Z",
+      "instante": "2026-11-30T19:21:34.021Z",
       "metodo": "GET",
       "url": "http://localhost:3000/livros",
       "cabecalhosEnviados": {},
@@ -1845,7 +1845,7 @@
         "connection": "keep-alive",
         "content-length": "28",
         "content-type": "application/json; charset=utf-8",
-        "date": "Mon, 30 Nov 2026 17:29:04 GMT",
+        "date": "Mon, 30 Nov 2026 19:21:34 GMT",
         "etag": "W/\"1c-Egv+2+mnehVfSShPsoxEIXx6naw\"",
         "keep-alive": "timeout=5",
         "x-powered-by": "Express"
@@ -1854,7 +1854,7 @@
         "quantidade": 0,
         "livros": []
       },
-      "duracaoMs": 20,
+      "duracaoMs": 8,
       "aprovado": true
     }
   ]

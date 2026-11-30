@@ -25,7 +25,7 @@ O banco de dados, a tabela e os três livros iniciais são criados automaticamen
 - [better-sqlite3](https://github.com/WiseLibs/better-sqlite3/blob/master/docs/api.md): acesso ao SQLite com consultas parametrizadas e transação na carga inicial.
 - nodemon: reinício durante o desenvolvimento.
 
-Dependências instaladas nesta entrega: Express 5.3.0, better-sqlite3 13.2.0 e nodemon 3.1.14. O package-lock.json registra as versões resolvidas.
+Dependências instaladas nesta entrega: Express 5.3.0, better-sqlite3 12.11.1 e nodemon 3.1.11. O package-lock.json registra as versões resolvidas.
 
 ## Pré-requisitos
 
@@ -276,7 +276,7 @@ HTTP 400:
 
 ## Testes executados e prints
 
-Execução real iniciada em **30/11/2026, 14:29:01 (America/Fortaleza)**, com banco novo e servidor na porta 3000. Resultado: **64/64 verificações aprovadas**, incluindo os dez testes obrigatórios.
+Execução real iniciada em **30/11/2026, 16:21:32 (America/Fortaleza)**, com banco novo e servidor na porta 3000. Resultado: **64/64 verificações aprovadas**, incluindo os dez testes obrigatórios.
 
 Os PNGs são capturas do [relatório HTML](docs/evidencias/relatorio.html), gerado a partir das requisições HTTP reais realizadas pelo script com fetch do Node.js. Cada print mostra método, URL, corpo enviado, status e resposta recebida. O [arquivo de resultados](docs/evidencias/resultados.json) preserva os registros completos, incluindo cabeçalhos e horários.
 
